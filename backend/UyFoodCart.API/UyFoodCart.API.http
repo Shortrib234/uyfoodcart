@@ -1,0 +1,6 @@
+@UyFoodCart.API_HostAddress = http://localhost:5109
+
+GET {{UyFoodCart.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

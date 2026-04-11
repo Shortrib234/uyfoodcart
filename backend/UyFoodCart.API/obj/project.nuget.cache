@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "2D09DMCcE28=",
+  "success": true,
+  "projectFilePath": "C:\\miniproject\\uyfoodcart\\backend\\UyFoodCart.API\\UyFoodCart.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lohith\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.7\\microsoft.aspnetcore.openapi.9.0.7.nupkg.sha512",
+    "C:\\Users\\lohith\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\lohith\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\10.1.7\\swashbuckle.aspnetcore.swaggerui.10.1.7.nupkg.sha512"
+  ],
+  "logs": []
+}
